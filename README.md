@@ -61,6 +61,10 @@
 
 https://afdian.com/a/moban2026
 
+作品集落地页（同内容备份，国内可直开）：
+
+https://fcnatuqmh910.doubao.link/app/app_17kkg7cn302
+
 ## 授权说明
 
 作品仅供个人使用，不得原样转售、二次分发或打包上传公开素材库。宣传内容真实准确，不做收益承诺与绝对化表述。
